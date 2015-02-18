@@ -68,7 +68,7 @@ __IMPORTANT NOTE: Because of this change in v0.10, XML files generated in v0.10 
 ## `argN` attributes
 
 ### New in v0.11
-Starting from v0.11, MAE supports for creating ling tags with arbitrary number of arguments. Unless specified in DTD, MAE will initiate a ling element with two arguments, "from" and "to". To define number of arguments in DTD, one needs to use argN attributes. For example, to define a ling element with 4 arguments:
+Starting from v0.11, MAE supports for creating link tags with arbitrary number of arguments. Unless specified in DTD, MAE will initiate a link tag with two default arguments, "from" and "to", just like it did in the past. To define the number of arguments of a particular type of link tag, one needs to use argN attributes in DTD. For example, to define a link tag with 4 arguments:
 
     <!ELEMENT LinkTagName EMPTY >
     <!ATTLIST LinkTagName arg0 IDREF #REQUIRED>
