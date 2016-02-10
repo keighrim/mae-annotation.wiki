@@ -1,9 +1,45 @@
-#### Welcome to the mae-annotation
-
-MAE (Multi-document Annotation Environment) is a software annotation tool originally created by Amber Stubbs, a Brandeis alumna, for use in her dissertation research. It is written in Java, with a SQLite database back end.
-***
+# MAE user's guide
+1. Introduction
+    1. [Features](#features)
+    1. [License](#license)
+    1. [Contributors](#contributors)
+    1. [Contact](#contact)
 1. [[Getting started|getting-started]]
 1. [[Defining an annotation task|defining-dtd]]
 1. [[Annotation workflow|annotation]]
 1. [[Adjudication workflow|adjudication]]
 
+## Introduction 
+
+MAE (Multi-purpose Annotation Environment) is a software annotation tool for text annotation. 
+
+### Features
+
+* Flexibility in defining custom annotation tasks, 
+* Arbitrary tag anchoring, including
+    * discontiguous text spans, 
+    * non-consuming tags, 
+* Easy creation of links between extent entities
+* Stand-off XML output in line with Linguistic Annotation Framework ([Ide and Romary, 2004](http://anthology.aclweb.org/W/W03/W03-0804.pdf))
+
+### License 
+MAE is a free software: you can redistribute it and/or modify it under the terms of the [GNU General Public License](http://www.gnu.org/licenses/gpl.html) as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+Also, current MAE is written using open source software below.
+
+#### Open source software used in MAE
+
+* [Maven](https://maven.apache.org/) ([apache2](http://www.apache.org/licenses/))
+* [Apache common-io](https://commons.apache.org/) ([apache2](http://www.apache.org/licenses/))
+* [Xerial sqlite3-JDBC driver](https://bitbucket.org/xerial/sqlite-jdbc) ([apache2](http://www.apache.org/licenses/))
+* [ORMlite](http://ormlite.com/) ([open source license](http://ormlite.com/javadoc/ormlite-core/doc-files/ormlite_9.html#License)) 
+
+
+### Contributors
+
+* Original program by [Amber Stubbs](http://amberstubbs.net/) ([Stubbs, 2011](https://aclweb.org/anthology/W/W11/W11-0416.pdf))
+* [Keigh Rim](https://github.com/keighrim)
+
+### Contact
+
+Please use [issue tracker](https://github.com/keighrim/mae-annotation/issues) on the project repository for reporting bug or feedback. 

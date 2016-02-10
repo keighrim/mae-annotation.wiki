@@ -1,4 +1,5 @@
 # MAE user's guide
+1. [[Introduction|Home]]
 1. [[Getting started|getting-started]]
 1. Defining an annotation task
     1. [Defining task](#task-name)
