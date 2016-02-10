@@ -1,3 +1,13 @@
+# MAE user's guide
+1. [[Getting started|getting-started]]
+1. Defining an annotation task
+    1. [Defining task](#task-name)
+    1. [Defining tags](#tag-elements)
+    1. [Definiing attributes](#attributes)
+    1. [Sample](#full-spec-sample)
+1. [[Annotation workflow|annotation]]
+1. [[Adjudication workflow|adjudication]]
+ 
 ## Defining an Annotation Task
 
 Creating an annotation task for MAE is fairly straightforward. The format of the input is a simplified DTDs (Document Type Definitions) used for specifying XML elements/tags. There are three main parts of task creation: the task name, the tag names, and the tag attributes. DTDs are plain text files with a `.dtd` extension – you can create them in any text editing program. For full specification for DTD declaration, refer to the web resources, such as Wikipedia. Note that current version of MAE does not support full functionality of DTD declarations.
@@ -133,6 +143,6 @@ To summarize,
 * \__REQUIRE__ : `#REQUIRE` or `#IMPLIED`
 * \__DEF_VALUE__ : the default value, double-quoted 
 
-### What's next
+### Full spec sample
 
 Take a look at this [sample DTD] (https://github.com/keighrim/mae-annotation/blob/master/samples/sampleTask.dtd). Pay attention to comment lines in <!-- -->, as we tried to show examples of each variance of definitions.

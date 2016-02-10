@@ -1,0 +1,50 @@
+# MAE user's guide
+1. Getting started
+    1. [Requirements](#requirements)
+    1. [Download](#download)
+    1. [Run](#running)
+    1. [Build](#building-from-the-source)
+1. [[Defining an annotation task|defining-dtd]]
+1. [[Annotation workflow|annotation]]
+1. [[Adjudication workflow|adjudication]]
+ 
+## Getting started
+
+### Requirements
+
+#### To run: Java
+
+MAE is written in JAVA. Thus, to run MAE, users need JAVA. Mae 0.x requires JAVA 6, while 1.x requires JAVA 7. Annotators can download and install Java from [Oracle](http://java.com/en/download/) (cross-platform) or an open source alternative, [OpenJDK](http://openjdk.java.net/install/) project (for GNU/linux)
+
+#### To compile from the source code: Maven
+Stating from v1.0, MAE is using [Maven](https://maven.apache.org/) to build. That is, Maven is required to compile MAE from the source.
+
+### Download 
+Use [releases page](https://github.com/keighrim/mae-annotation/releases) to download executable binary (`jar`) or release package (`zip`).
+
+### Running
+To run MAE, users need to run `mae-<VERSION>.jar` file. The exact file name can vary depend on the version.
+
+Simply double click `.jar` file in file explorers, to run. 
+
+It can run from command line, which will print out runtime logs;
+    
+    > java -jar <MAE>.jar
+
+### Building from the source
+
+Get the source code by cloning the repository ([git](https://git-scm.com/) is required).
+
+    > git clone https://github.com/keighrim/mae-annotation
+
+[Once Maven is ready](https://maven.apache.org/install.html), building is fairly easy.
+
+    > cd mae-annotation
+    > mvn package
+
+This will generate executable `mae-<VERSION>.jar` file in `target` directory
+
+For the most recent, pre-release, and *unstable* version, compile from [`develop`](https://github.com/keighrim/mae-annotation/tree/develop) branch.
+
+    > git checkout develop
+    > mvn package
