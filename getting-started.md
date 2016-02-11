@@ -20,6 +20,9 @@ MAE is written in JAVA. Thus, to run MAE, users need JAVA. Mae 0.x requires JAVA
 #### To compile from the source code: Maven
 Stating from v1.0, MAE is using [Maven](https://maven.apache.org/) to build. That is, Maven is required to compile MAE from the source.
 
+#### Unicode Font
+To provide robust support for Unicode characters, MAE is using [DejaVu Sans](http://dejavu-fonts.org/wiki/Main_Page) font as the default. However, the font is not embedded in MAE, so users need to install it for better Unicode rendering.
+
 ### Download 
 Use [releases](https://github.com/keighrim/mae-annotation/releases) page to download executable binary (`jar`) or release package (`zip`).
 
