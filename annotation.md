@@ -26,9 +26,12 @@ MAE can load up a plain text file as a primary document for annotation or an exi
 To load up a document use `[File] > [Open Document]`.
 
 Annotators can open an existing XML file as an annotation work, only when it matches to the task definition currently loaded (the root node of the XML).
-Otherwise MAE will open the XML as a plain text. 
+Otherwise MAE will open the XML as a plain text. This brings up two important points to note;
+* MAE will accept any XML file with a matching task name as a valid annotation work, even the actual is tag instances are invalid because of revisions to the specification or something else. This WILL cause errors while running the program.
+* For any reason, when someone needs to open old annotation work with a newer DTD, old files need to be modified manually to match not only the task name but, mor importantly, the contents of annotation instances. 
 
-Make sure the file is encoded with UTF-8. 
+Also, to handle Unicode properly, MAE decodes all files with UTF-8 codes. Make sure the file is encoded with UTF-8. 
+
 The document will be showed up at the top half of the interface.
 
 ### Annotating document
@@ -97,7 +100,7 @@ Otherwise the corresponding tag is highlighted in the document area.
 (Note that `All Extents` table is not editable at all.)
 
 Annotators need to pay a special attention when editing `spans` attribute, since the value needs to be in a specific format.
-Use ASCII tilde (`~`) to connect start and end offsets for a single span, and use comma `,` to delimit discontiguous spans.
+Use ASCII tilde (<kbd>~</kbd>) to connect start and end offsets as a single span, and use comma (<kbd>,</kbd>) to delimit discontiguous spans.
 Also note that the start offsets are inclusive, while the end offsets are exclusive (e.g. `3~4` indicate a single character offset [3])
 
 ##### Set an argument of a link tag
@@ -108,12 +111,12 @@ To manually set an argument of a link tag after it is created, annotators can
 The latter will bring up a dialog to specify which link tag that takes the extent tag as which argument.
 
 ##### Deleting tags
-A deletion operation is only achievable through the context menu after selecting desired tags. 
+Deletion operation is only achievable through the context menu after selecting desired tags, either from the table or on the text.
 
 ### Saving annotation 
-MAE will be tracking change status after any save event, showing asterisk `*` in front of the file name if there are unsaved changes. 
-If an user tries to close the annotation work without saving changes, MAE will alert them.
-However, currently MAE does not support auto-save or recovery feature. So make a save frequently. 
+MAE will be showing asterisk `*` in front of the file name if there are unsaved changes. 
+Also, if an user tries to close the annotation work without saving changes, MAE will alert them.
+However, currently MAE does not support auto-save or recovery feature. So make saves frequently. 
 
 #### Output example
 
