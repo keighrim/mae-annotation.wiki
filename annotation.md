@@ -20,6 +20,7 @@ These colors are randomly generated at the load and automatically assigned to vi
 Annotators can turn on or off these colors as they want by clicking on the color indicators. 
 Also you'll notice that an extra table, `All Extents`, is there. 
 This table will list up all extent tags marked up and is useful for some reasons, we'll talk about them in the below.
+On the link-tag side, instead of colors, MAE will italicizing text spans of extent tags (arguments) related to each link tag type, which is also can be toggled using checkbox on the tags.
 
 ### Loading annotation document  
 MAE can load up a plain text file as a primary document for annotation or an existing XML annotation task.
