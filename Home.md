@@ -4,14 +4,14 @@
     1. [License](#license)
     1. [Contributors](#contributors)
     1. [Contact](#contact)
-1. [[Getting started|getting-started]]
-1. [[Defining an annotation task|defining-dtd]]
-1. [[Annotation workflow|annotation]]
-1. [[Adjudication workflow|adjudication]]
+1. [[Getting Started|getting-started]]
+1. [[Defining an Annotation Task|defining-dtd]]
+1. [[Annotation Workflow|annotation]]
+1. [[Adjudication Workflow|adjudication]]
 
 ## Introduction 
 
-MAE (Multi-purpose Annotation Environment) is a software annotation tool for text annotation. 
+MAE (Multi-document Annotation Environment) is a annotation tool for natural language text annotation. 
 
 ### Features
 
@@ -20,6 +20,7 @@ MAE (Multi-purpose Annotation Environment) is a software annotation tool for tex
     * discontiguous text spans, 
     * non-consuming tags, 
 * Easy creation of links between extent entities
+* Visually supported adjudication of multiple annotations
 * Stand-off XML output in line with Linguistic Annotation Framework ([Ide and Romary, 2004](http://anthology.aclweb.org/W/W03/W03-0804.pdf))
 
 ### License 
@@ -27,7 +28,7 @@ MAE is a free software: you can redistribute it and/or modify it under the terms
 
 Also, current MAE is written using open source software below.
 
-#### Open source software used in MAE
+#### Open Source Software Used in MAE
 
 * [Maven](https://maven.apache.org/) ([apache2](http://www.apache.org/licenses/))
 * [Apache common-io](https://commons.apache.org/) ([apache2](http://www.apache.org/licenses/))

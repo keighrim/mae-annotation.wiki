@@ -1,23 +1,23 @@
 # MAE user's guide
 1. [[Introduction|Home]]
-1. Getting started
+1. Getting Started
     1. [Requirements](#requirements)
     1. [Download](#download)
     1. [Run](#running)
     1. [Build](#building-from-the-source)
-1. [[Defining an annotation task|defining-dtd]]
-1. [[Annotation workflow|annotation]]
-1. [[Adjudication workflow|adjudication]]
+1. [[Defining an Annotation Task|defining-dtd]]
+1. [[Annotation Workflow|annotation]]
+1. [[Adjudication Workflow|adjudication]]
  
-## Getting started
+## Getting Started
 
 ### Requirements
 
-#### To run: Java
+#### To Run: Java
 
-MAE is written in JAVA. Thus, to run MAE, users need JAVA. Mae 0.x requires JAVA 6, while 1.x requires Java 7. Annotators can download and install Java from [Oracle](http://java.com/en/download/) (cross-platform) or an open source alternative, [OpenJDK](http://openjdk.java.net/install/) project (for GNU/linux)
+MAE is written in JAVA. Thus, to run MAE, users need JAVA. Mae 0.x requires JAVA 6, while 1.x/2.x requires Java 7. Annotators can download and install Java from [Oracle](http://java.com/en/download/) (cross-platform) or an open source alternative, [OpenJDK](http://openjdk.java.net/install/) project (for GNU/linux)
 
-#### To compile from the source code: Maven
+#### To Compile from the Source Code: Maven
 Stating from v1.0, MAE is using [Maven](https://maven.apache.org/) to build. That is, Maven is required to compile MAE from the source.
 
 #### Unicode Font
@@ -35,7 +35,7 @@ It can run from command line, which will print out runtime logs;
     
     > java -jar <MAE>.jar
 
-### Building from the source
+### Building from the Source
 
 Get the source code by cloning the repository ([git](https://git-scm.com/) is required).
 
