@@ -8,6 +8,7 @@
 1. [[Defining an Annotation Task|defining-dtd]]
 1. [[Annotation Workflow|annotation]]
 1. [[Adjudication Workflow|adjudication]]
+1. [[IAA calculator|iaacalc]]
  
 ## Getting Started
 
@@ -15,7 +16,14 @@
 
 #### To Run: Java
 
-MAE is written in JAVA. Thus, to run MAE, users need JAVA. Mae 0.x requires JAVA 6, while 1.x/2.x requires Java 7. Annotators can download and install Java from [Oracle](http://java.com/en/download/) (cross-platform) or an open source alternative, [OpenJDK](http://openjdk.java.net/install/) project (for GNU/linux)
+MAE is written in JAVA. Thus, to run MAE, users need JAVA. Different versions of MAE requires different minimum Java versions. In short, Java 8 or later works for all MAE. For details see the table below. Annotators can download and install Java from [Oracle](http://java.com/en/download/) (cross-platform) or an open source alternative, [OpenJDK](http://openjdk.java.net/install/) project (for GNU/linux)
+
+ MAE | minimum Java required 
+:---:|:---:
+0.x| Java 6 
+1.0| Java 7 
+2.0| Java 7 
+2.1| Java 8 
 
 #### To Compile from the Source Code: Maven
 Stating from v1.0, MAE is using [Maven](https://maven.apache.org/) to build. That is, Maven is required to compile MAE from the source.

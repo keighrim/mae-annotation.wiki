@@ -8,6 +8,7 @@
     1. [Annotating Document](#annotating-document)
     1. [Saving Annotation ](#saving-annotation )
 1. [[Adjudication Workflow|adjudication]]
+1. [[IAA calculator|iaacalc]]
 
 ## Annotating with MAE
 
@@ -17,7 +18,7 @@ Once a valid task definition is provided, annotators can start annotation task b
 MAE will generate tables corresponding to tags defined in the DTD in the bottom half of the interface. 
 You'll notice that each extent tag type has been assigned with a color.
 These colors are randomly generated at the load and automatically assigned to visualize extent tags on the primary text for annotators.
-Annotators can turn on or off these colors as they want by clicking on the color indicators. 
+Annotators can turn on or off these colors as they want by clicking on the color indicators, or (from v2.1) can change the color with right-clicking.
 Also you'll notice that an extra table, `All Extents`, is there. 
 This table will list up all extent tags marked up and is useful for some reasons, we'll talk about them in the below.
 On the link-tag side, instead of colors, MAE will italicizing text spans of extent tags (arguments) related to each link tag type, which is also can be toggled using checkbox on the tags.

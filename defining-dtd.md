@@ -8,6 +8,7 @@
     1. [Sample](#full-spec-sample)
 1. [[Annotation Workflow|annotation]]
 1. [[Adjudication Workflow|adjudication]]
+1. [[IAA calculator|iaacalc]]
  
 ## Defining an Annotation Task
 

@@ -8,6 +8,7 @@
 1. [[Defining an Annotation Task|defining-dtd]]
 1. [[Annotation Workflow|annotation]]
 1. [[Adjudication Workflow|adjudication]]
+1. [[IAA calculator|iaacalc]]
 
 ## Introduction 
 
@@ -36,13 +37,13 @@ Also, current MAE is written using open source software below.
 * [LogBack logging framework](http://logback.qos.ch/) ([LGPL 2.1](http://logback.qos.ch/license.html))
 * [SLF4J logging framwork](http://www.slf4j.org/) ([MIT](http://www.slf4j.org/license.html))
 * [ORMlite](http://ormlite.com/) ([open source license](http://ormlite.com/javadoc/ormlite-core/doc-files/ormlite_9.html#License)) 
-
+* [DKPro Statistics](https://dkpro.github.io/dkpro-statistics/) ([apache2](http://www.apache.org/licenses/))
 
 ### Contributors
 
 * Original program by [Amber Stubbs](http://amberstubbs.net/) ([Stubbs, 2011](https://aclweb.org/anthology/W/W11/W11-0416.pdf))
-* [Keigh Rim](https://github.com/keighrim)
+* [Keigh Rim](https://github.com/keighrim) (Rim, 2016, forthcoming)
 
 ### Contact
 
-Please use [issue tracker](https://github.com/keighrim/mae-annotation/issues) on the project repository for reporting bug or feedback. 
+Please use the [issue tracker](https://github.com/keighrim/mae-annotation/issues) on the project repository for reporting bug or feedback. 
