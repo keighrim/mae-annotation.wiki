@@ -41,7 +41,7 @@ Also, current MAE is written using open source software below.
 
 ### Contributors
 
-* [Keigh Rim](https://github.com/keighrim) ([Rim, 2016](http://sigsem.uvt.nl/isa12/ISA12proceedings.pdf#page=85))
+* [Keigh Rim](https://github.com/keighrim) ([Rim, 2016](http://sigsem.uvt.nl/isa12/ISA12Proceedings.pdf#page=85))
 * [Amber Stubbs](http://amberstubbs.net/) ([Stubbs, 2011](https://aclweb.org/anthology/W/W11/W11-0416.pdf))
 
 
