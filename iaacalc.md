@@ -52,7 +52,7 @@ However, since not all attributes are designed to be comparable or to be relevan
 When all configurations are ready, pressing `Continue` button will start calculation, which can take some time. The result is printed out in separate window as plain text.
 
 ### Levels and Scopes
-**As of the MAE 2.1.2**, MAE supports the calculation of IAA on three levels and two different scopes. **Note that** currently MAE only can handle extent tags for IAA calculation. 
+**As of the MAE 2.1.2**, MAE supports the calculation of IAA on three levels and two different scopes. **Note that** currently MAE can handle IAA calculation only on extent tags.
 
 #### Scopes of Extent Tags
 
@@ -62,14 +62,14 @@ For labeling tasks, we assume that the base data for annotation contains the inf
 For example, identifying speech acts for each turn from the dialog transcription would be a lableing task only if the *turns* are already marked in the base corpus. 
 That being said, MAE will consider all segments from different annotators that have completely matching extents/spans as an atomic unit to decide if annotators agreed or disagreed on that particular unit. 
 
-Currently the MAE supports multi-π (widely known as Fleiss' Kappa) metric to measure agreement of labeling tasks, and we are working on adding more metrics, such as multi-κ and weighted α.
+Currently the MAE supports multi-π (widely known as Fleiss' Kappa) and multi-κ (also known as Hubert's Kappa) metric to measure agreement of labeling tasks, and we are working on adding more metrics, such as and weighted α.
 
 ##### Segmentation task
 The scope of a segmentation (also called as a unitizing task) is to find starting and ending boundaries of *segments* of interest. 
 The segmentation task can be exhaustively consuming the entire text, which means every ending boundary of a segment is the starting point of the next segment, or not. 
-For example, Chinese word segmentation annotation should consume the base text completely, while marking up named entities in the given text does not. 
+For example, Chinese word segmentation annotation should consume the base text completely, while marking up named entities in the given text probably does not. 
 Often times, a segmentation task includes a labeling task too, such that annotators are asked to categorize a unit once they managed to identify the boundaries of it. 
-(e.g. identify a named entity first, and then decide whether it is a person, a place, or an organization)
+(e.g. identify a named entity first, and then decide whether it is a person, a place, or an organization, etc.)
 
 For segmentation tasks, currently the MAE supports Krippendorf's α<sub>U</sub> metric which measures the agreement of both boundaries/spans of segments and the labels given to each segment. 
 Details on computing α<sub>U</sub> can be found in:
@@ -79,11 +79,12 @@ Details on computing α<sub>U</sub> can be found in:
 #### Agreement Levels
 
 ##### Cross-tag level
-Cross-tag level calculation will treat all tags at the level as *labels*.
-**Attributes of the tags are ignored at this level.**
+To compute agreement over multiple tags, the target tags should be on cross-tag level. 
+All tags selected for this level and the same metric will be treated as a single pool for *labels*.
+For example, if the task defines "person", "place", and "organization" as different extent tags and the user wants to compute *segmentation* agreement across them using Alpha-U, one must select "Cross-tag" and "Alpha-U" for all three tags. 
 
 ##### Tag-level
-On the individual tag level, MAE calculates the agreement of markedness (for labeling tasks) or the agreement of spans (for segmentation tasks).
+MAE calculates the agreement of markedness ( *for labeling tasks* ) or the agreement of spans ( *for segmentation tasks* ) on the individual tag level.
 
 ##### Attribute-level
-At the most specifc level,  the attribute level, MAE would take attribute values as *labels* and then computes agreements of markedness/spans labeled with the attribute values. 
+At this most specifc level, MAE would take attribute values as *labels* and then computes agreements of markedness/spans labeled with the attribute values. 
