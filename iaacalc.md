@@ -13,8 +13,8 @@
 ## Inter-Annotator Agreement Calculator
 
 ### Inter-Annotator Agreement
-Inter-Annotator Agreement (IAA) is a metric to measure the reliability of annotation project design as well the resultant dataset. Higher agreement between different human annotators is often interpreted as a consistent task definition, easier-to-follow guidelines, and a reliable dataset. 
-As of MAE 2.1, we introduced a built-in IAA calculator to provide task designers with a quick and easy measurement of cross-tag level, individual tag-level and attribute-level agreements, thus to help project managers to spot common sources of error/underspecification in the annotation scheme.
+Inter-Annotator Agreement (IAA) is a measurement for the reliability of annotation project design as well as the resultant dataset. Higher agreement between different human annotators is naturally interpreted as a result from consistent task instructions, easy-to-follow guidelines, and a reliable dataset. 
+As of MAE 2.1, we introduced a built-in IAA calculator to provide task designers with a quick and easy measurement of cross-tag level, individual tag-level and attribute-level agreements, thus to help project managers to spot erroneous or underspecified material in the annotation scheme.
 
 We are using [`dkpro-statistics-agreement`](https://dkpro.github.io/dkpro-statistics/) library that comes with implementations of various IAA metrics from π, κ, and α families.
 For details on differences between those metrics, refer to: 
@@ -28,26 +28,67 @@ Also, for details on Java implementations of those metrics, refer to [`dkpro-sta
 ### Preparing Dataset
 To use IAA calculator in MAE, filenames in the dataset should be formatted in a specific way. 
 
-##### All annotation files should in a directory 
-One needs to aggregate all files from the dataset in a directory, and the directory should contain only those files. 
+##### All annotation files should in a single directory or subdirectories named after annotators
+For example, supposed we have three annotators, `ba`, `fr`, and `ge`
+The code expect the data formatted as
+```
+dataset (top directory)
+├── ba
+│   ├── document1_ba.xml
+│   ├── document2_ba.xml
+│   ├── document3_ba.xml
+│   └── ...
+├── fr
+│   ├── document1_fr.xml
+│   ├── document2_fr.xml
+│   ├── document3_fr.xml
+│   └── ...
+└── ge
+    ├── document1_ge.xml
+    ├── document2_ge.xml
+    ├── document3_ge.xml
+    └── ...
+```
+or as
+```
+e.g. for three annotators "ba", "fr", "ge"
+
+dataset (top directory)
+├── document1_ba.xml
+├── document2_ba.xml
+├── document3_ba.xml
+├── ...
+├── ...
+├── document1_fr.xml
+├── document2_fr.xml
+├── document3_fr.xml
+├── ...
+├── document1_ge.xml
+├── document2_ge.xml
+├── document3_ge.xml
+└── ...
+```
+The directories should contain only those XML files. 
 
 ##### File extensions should be `XML`
 All files are required to have `.xml` extensions. 
 
 ##### File name is formatted as `DOCUMENT_ANNOTATOR.xml`
-A unique name associated with each document should precede an identifier for the annotator who worked on the document. Two parts should be glued with an underscore ("_").
+A unique name associated with each document should precede an identifier for the annotator who worked on the document. Two parts should be glued with an underscore ("_"), and annotator identifiers cannot have underscores inside.
 
 ### How to Use
-IAA calculator is accessible through `Mode` in the main menu. To launch the calculator, a DTD should be loaded from the main MAE first (a stand-alone version that can handle DTD intrinsicly is planned).
+IAA calculator is accessible through `Mode` in the main menu. To launch the calculator, a DTD should be loaded from the main MAE first (a stand-alone version that can handle DTD intrinsically is planned).
 
 Once in the calculator, the path to the dataset should be set first by the button on the top. 
 
-On the left-side of the calculator, users can choose the way how to compute agreement for tags - the scope, the level, and the metric to use for each tag. 
+When the user points to the location of the dataset, MAE walks through the files and identify existing annotators by their ID's. The annotator ID's will be listed up on the left side of the calculator windows. User can choose which annotators to include in the calculation (An option to automate pairwise calculation is planned).
+
+On the center of the calculator, users can choose the way how to compute agreement for different tags - the scope, the level, and the metric to use for each tag. 
 We'll talk more on scopes and levels in the next section. 
 
 Then, additionally on the right side, users can choose which attributes they want to include in the calculation. 
 By default, all attributes are selected. 
-However, since not all attributes are designed to be comparable or to be relevant, users can ignore certain attributes as they want, for example, one might not want to see the agreement on `comment` attribute which they used to collect annotators' temporary memos.
+However, since not all attributes are designed to be comparable or to be relevant, users can ignore certain attributes as they want, for example, one might not want to see the agreement on `comment` attribute that they used to collect annotators' temporary notes.
 
 When all configurations are ready, pressing `Continue` button will start calculation, which can take some time. The result is printed out in separate window as plain text.
 
