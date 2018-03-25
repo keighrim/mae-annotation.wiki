@@ -130,6 +130,25 @@ MAE allows you to set default values for any attribute by placing the desired va
 Please note that if a list of options is defined in an attribute but the default value does not appear in the list, MAE will not provide that default value when creating a new tag.
 Also, remember that by giving an attribute a default value, annotators might skip annotating the attribute by mistake. Especially for required or important attributes, we highly recommend not to provide a default value only reduce human errors.
 
+#### Using NC Extent tags to annotate timelines
+
+You can use NC Extent tags to hack together a table that could be used as a timeline, as shown below.
+
+```dtd
+    <!ELEMENT TemporalOrder (#PCDATA) >
+    <!ATTLIST TemporalOrder spans #IMPLIED >
+    <!ATTLIST TemporalOrder Character (Char1 | Char2 | Char2) #IMPLIED>
+    <!ATTLIST TemporalOrder 1 CDATA #IMPLIED>
+    <!ATTLIST TemporalOrder 2 CDATA #IMPLIED>
+    <!ATTLIST TemporalOrder 3 CDATA #IMPLIED>
+    <!ATTLIST TemporalOrder 4 CDATA #IMPLIED>
+```
+
+![Timeline in MAE](https://filedn.com/lIMcLnuUFFN5R3b3EtoMy94/Img/MAE-timeline.png)
+
+The number of attributes will correspond to the number of columns in the table. The annotators can later fill them in with the text values, which could be e.g. the codes from annotated even spans. MAE displays them as tooltips.
+
+
 #### Putting All Together
 
 Defining an attribute might end up with involving some complexity, as it has many properties to define:
