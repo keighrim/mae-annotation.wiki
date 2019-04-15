@@ -16,7 +16,7 @@
 Inter-Annotator Agreement (IAA) is a measurement for the reliability of annotation project design as well as the resultant dataset. Higher agreement between different human annotators is naturally interpreted as a result from consistent task instructions, easy-to-follow guidelines, and a reliable dataset. 
 As of MAE 2.1, we introduced a built-in IAA calculator to provide task designers with a quick and easy measurement of cross-tag level, individual tag-level and attribute-level agreements, thus to help project managers to spot erroneous or underspecified material in the annotation scheme.
 
-We are using [`dkpro-statistics-agreement`](https://dkpro.github.io/dkpro-statistics/) library that comes with implementations of various IAA metrics from π, κ, and α families.
+MAE is using [`dkpro-statistics-agreement`](https://dkpro.github.io/dkpro-statistics/) library that comes with implementations of various IAA metrics from π, κ, and α families.
 For details on differences between those metrics, refer to: 
 
 * Artstein, R., & Poesio, M. (2008). Inter-coder agreement for computational linguistics. *Computational Linguistics*, 34(4), 555-596.
@@ -51,8 +51,6 @@ dataset (top directory)
 ```
 or as
 ```
-e.g. for three annotators "ba", "fr", "ge"
-
 dataset (top directory)
 ├── document1_ba.xml
 ├── document2_ba.xml
@@ -68,13 +66,13 @@ dataset (top directory)
 ├── document3_ge.xml
 └── ...
 ```
-The directories should contain only those XML files. 
+The directories should contain only those XML files (watch for OS-generated metadata files such as `desktop.ini`, `.DS_Store`). 
 
 ##### File extensions should be `XML`
 All files are required to have `.xml` extensions. 
 
 ##### File name is formatted as `DOCUMENT_ANNOTATOR.xml`
-A unique name associated with each document should precede an identifier for the annotator who worked on the document. Two parts should be glued with an underscore ("_"), and annotator identifiers cannot have underscores inside.
+A unique name associated with each document should precede an identifier for the annotator who worked on the document. Two parts should be glued with an underscore (`_`), and annotator identifiers must not include have underscores. Also note that both document IDs and annotator IDs are *case-sensitive*. Especially Windows users should pay an extra attention to file names. 
 
 ### How to Use
 IAA calculator is accessible through `Mode` in the main menu. To launch the calculator, a DTD should be loaded from the main MAE first (a stand-alone version that can handle DTD intrinsically is planned).
