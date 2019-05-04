@@ -8,7 +8,7 @@
 1. [[Defining an Annotation Task|defining-dtd]]
 1. [[Annotation Workflow|annotation]]
 1. [[Adjudication Workflow|adjudication]]
-1. [[IAA calculator|iaacalc]]
+1. [[IAA calculator|IAA-Calculator]]
 
 ## Introduction 
 
