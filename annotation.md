@@ -8,7 +8,7 @@
     1. [Annotating Document](#annotating-document)
     1. [Saving Annotation ](#saving-annotation )
 1. [[Adjudication Workflow|adjudication]]
-1. [[IAA calculator|iaacalc]]
+1. [[IAA calculator|IAA-Calculator]]
 
 ## Annotating with MAE
 
