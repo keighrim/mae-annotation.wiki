@@ -8,7 +8,7 @@
     1. [Adjudicating Tags](#adjudicating-tags)
     1. [Adjudicating Attributes](#adjudicating-attributes)
     1. [General Considerations](#general-considerations)
-1. [[IAA calculator|iaacalc]]
+1. [[IAA calculator|IAA-Calculator]]
 
 ## Adjudication with MAE
 
