@@ -1,0 +1,1 @@
+Rusya Devlet Başkanı Vladimir Putin, ülkesinin geliştirdiği ilk koronavirüs aşısı olan Sputnik V'nin ardından ikinci aşının eylül ayında hazır olacağını söyledi.
